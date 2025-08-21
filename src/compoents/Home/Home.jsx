@@ -30,7 +30,9 @@ const Home = () => {
   <h3 style={{fontSize:'50px', color:'white', listStyle:'inherit'}}>Specilisth in React</h3>
 </div>
 <div >
-
+<section>
+  <h1>About Section</h1>
+</section>
   
 </div>
     </div>
