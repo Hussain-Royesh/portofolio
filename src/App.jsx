@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import './index.css'
-
+import { Route, Routes } from 'react-router-dom'
 import Navbar from './compoents/Navbar/Navbar.jsx'
 import Contact  from './compoents/Contact/Contact.jsx'
-import { Route, Routes } from 'react-router-dom'
+
 import Projects from './compoents/Projects/Projects.jsx'
 import Home from './compoents/Home/Home.jsx'
 
