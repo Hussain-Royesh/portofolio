@@ -1,0 +1,43 @@
+.Navbar {
+  padding: 20px 40px;
+  background-color: rgb(6, 105, 129);
+  border-radius: 1px;
+}
+
+.Navbar nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.socialmedia a {
+  margin-right: 15px;
+  color: white;
+  font-size: 24px; /* icon size */
+  transition: color 0.3s;
+  float: right;
+}
+
+.socialmedia a:hover {
+  color: rgb(54, 178, 232); /* hover effect */
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  color: white;
+  font-size: large;
+  font-style: oblique;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: rgb(36, 176, 198);
+}
